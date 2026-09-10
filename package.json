@@ -1,7 +1,10 @@
 {
   "name": "hello-world-test",
   "version": "1.0.0",
+  "dependencies": {
+    "serve": "^14.0.0"
+  },
   "scripts": {
-    "start": "npx serve . -l 3000"
+    "start": "serve . -l 3000"
   }
 }
